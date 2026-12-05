@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../public/css/style.css">
+</head>
+<body>
+
+    <main>
+
+        <form>
+                <div class="title">
+                    <h6>Student Regisration Form</h6>
+                </div>
+
+                <div class="main-info">
+                    <div class="forlables">
+                        <label for="fristName">Name</label>
+                        <label for="email">Email</label>
+                        <label for="age">Age</label>
+                        <label for="mobile">Mobile</label>
+                        <label for="course">Cource</label>
+                        <label for="">Marks</label>
+                    </div>
+                    <div class="forfilds">
+                            <div class="forname filds">
+                                <input type="text" name="fristName" pattern="[A-Za-z]+" maxlength="10">
+                                <input type="text" name="lastName" pattern="[A-Za-z]+" maxlength="10">
+                            </div>
+                            <div class="foremail filds">
+                                <input type="email" name="email" id="">
+                            </div>
+                            <div class="forage filds">
+                                <input type="number" name="age" min="1" max="100">
+                            </div>
+                            <div class="forage filds">
+                                <input type="text" name="mobile" pattern="[0-9]+" maxlength="10">
+                            </div>
+
+                            <div class="forcourse filds">
+                                <input type="text" list="courselist" name="course">
+                                <datalist id="courselist">
+                                    <optgroup value="Programming">
+                                        <option value="c">C</option>
+                                        <option value="cpp">C++</option>
+                                        <option value="java">Java</option>
+                                        <option value="python">Python</option>
+                                    </optgroup>
+                                </datalist>
+                            </div>
+                            <div class="formarks filds">
+                                <input type="text"   pattern="^(100(\.0)?|[0-9]{1,2}(\.[0-9])?)$"  >
+                            </div>
+                            
+                    </div>
+
+                </div>
+                <div class="other-info">
+                        <button>Save</button>
+                </div>
+        </form>
+
+    </main>
+</body>
+</html>

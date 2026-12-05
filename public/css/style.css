@@ -1,0 +1,97 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    height: 98vh;
+    background: linear-gradient(to top right, rgb(92, 126, 227), purple);
+}
+
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 90vh;
+}
+form{
+    background-color: white;
+    height: 70vh;
+    width: 40%;
+    border-radius: 7px;
+}
+.title{
+    background-color: black;  
+    color: white;
+    text-transform: uppercase;
+    text-align: center;
+    font-family: sans-serif;
+    padding: 2% 0%;
+    font-size: small;
+    border-radius: 7px 7px 0px 0px;
+}
+
+
+/* for lables */
+.main-info{
+    display:  flex;
+    width: 100%;
+}
+.forlables{
+    /* background-color: gray; */
+    height: 50vh;
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    /* gap: 10px; */
+    justify-content: space-evenly;
+    align-items: center;
+    font-size: small;
+}
+.forfilds{
+    /* background-color: hotpink; */
+    width: 70%;
+    height: 50vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: start;
+}
+input{
+    border-radius: 3px;
+    border-style: none;
+    border-color: none;
+    background-color: gainsboro;
+    height: 20px;
+}
+input:invalid{
+    border: 1px solid red;
+}
+
+/* forname */
+
+.forname{
+    display: flex;
+    /* width: 100%; */
+}
+.forname input{
+    width: 40%;
+    margin-right: 20px;
+}
+
+
+.other-info{
+    height: 15%;
+    display: block;
+}
+button{
+    text-align: center;
+    width: 15%;
+    height: 32px;
+    background-color: rgb(231, 30, 100);
+    /* padding: 0% 5%; */
+    margin-left: 65px;
+    border-radius: 7px;
+    color: whitesmoke;
+    text-transform: uppercase;  
+    border: none;
+}
